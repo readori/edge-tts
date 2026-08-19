@@ -45,10 +45,13 @@ python readori_tts_voice_audit.py \
   --input Readori-AISHELL3-VoiceCatalog.zip \
   --output-dir AISHELL3-audit
 ```
-### 如果 zip 文件在Win系统 C:\Downloads\Sherpa-onnx\ 下
+
+如果 zip 文件在Win系统 C:\Downloads\Sherpa-onnx\ 下
+
 ```bash
 python readori_tts_voice_audit.py --input ..\Readori-Kokoroint8-VoiceCatalog.zip --output-dir AISHELL3-audit
 ```
+
 输出 `readori-voices.audited.json`。`gender/age/accent` 等官方元数据不会被声学分析覆盖；`LUFS/RMS/F0/频谱中心` 与派生的“低音/高音、偏温暖/偏清亮、标准响度”等放在独立字段，并明确标识为 Readori 分析结果。
 
 ## 4. UI 原则

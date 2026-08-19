@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "readori.melo.zh-en.v1",
+  "modelProfile": "vits-melo-tts-zh_en",
+  "language": "zh-CN,en-US",
+  "speakerCount": 1,
+  "defaultSpeaker": 0,
+  "speakers": [
+    {
+      "sid": 0,
+      "sourceSpeakerId": "default",
+      "displayName": {
+        "zh": "Melo 中英女声",
+        "en": "Melo Chinese/English Female"
+      },
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "gender": "female",
+      "genderSource": "model package README",
+      "metadataSource": "vits-melo-tts-zh_en package README",
+      "analysisTags": [],
+      "acoustics": null,
+      "attributes": {
+        "capability": [
+          "bilingual"
+        ],
+        "speakerMode": [
+          "single"
+        ]
+      }
+    }
+  ]
+}

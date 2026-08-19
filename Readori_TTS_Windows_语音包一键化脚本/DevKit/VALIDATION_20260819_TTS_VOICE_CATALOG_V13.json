@@ -1,0 +1,32 @@
+{
+  "version": "v13",
+  "baseline": "Readori v12 TTSRuntimeStability",
+  "feature": "Generic Sherpa-ONNX TTS Voice Catalog Architecture",
+  "date": "2026-08-19",
+  "validation": {
+    "swift_frontend_parse": "164/164 PASS",
+    "swiftpm_dump_package": "PASS",
+    "swiftpm_describe": "PASS",
+    "info_plist": "PASS",
+    "localization": {
+      "en": 2791,
+      "zh_Hans": 2791,
+      "zh_Hant": 2791,
+      "duplicate_keys": 0
+    },
+    "python_scripts_compile": "PASS",
+    "generic_future_model_builder_test": "PASS - 3-speaker synthetic catalog inferred without preset",
+    "model_catalog_validation": "PASS",
+    "model_runtime_payload_unchanged": "PASS - all four model payloads byte-identical except readori-tts-model.json/readori-voices.json"
+  },
+  "models": {
+    "AISHELL3": {"speakers": 174, "female": 138, "male": 36, "defaultSpeaker": 0},
+    "KokoroInt8_v1_1": {"speakers": 103, "female": 58, "male": 45, "defaultSpeaker": 3},
+    "Melo_ZH_EN": {"speakers": 1, "female": 1, "defaultSpeaker": 0},
+    "Cantonese": {"speakers": 1, "gender": "unknown-not-guessed", "defaultSpeaker": 0}
+  },
+  "limitations": [
+    "No Xcode/iOS device runtime is available in this environment.",
+    "Objective acoustic labels require sherpa-onnx Python runtime on Mac/CI; the audit script is included but sherpa_onnx is not installed in this container."
+  ]
+}

@@ -1,0 +1,4 @@
+Readori TTS Windows One Click v1
+Generated 2026-08-19
+Pinned sherpa-onnx 1.13.6
+Python 3.12 x64 recommended

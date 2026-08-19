@@ -1,0 +1,48 @@
+{
+  "Readori-AISHELL3-VoiceCatalog-v13.zip": {
+    "speakerCount": 174,
+    "defaultSpeaker": 0,
+    "profile": "vits-icefall-zh-aishell3",
+    "genderCounts": {
+      "female": 138,
+      "male": 36
+    },
+    "catalogEntries": 174,
+    "modelSHA256": "5511d651b7840c0a93a6bbfd4afd070a2c7f39ca1ec3ff2ecd73191519bbb852",
+    "catalogSHA256": "6fe96c4536023007d2f5b99d1ad9d0d01b74c115f9d7346c816f016adb428b54"
+  },
+  "Readori-Cantonese-VoiceCatalog-v13.zip": {
+    "speakerCount": 1,
+    "defaultSpeaker": 0,
+    "profile": "vits-cantonese-hf-xiaomaiiwn",
+    "genderCounts": {
+      "unknown": 1
+    },
+    "catalogEntries": 1,
+    "modelSHA256": "7d8d4f5550b607999417a99131b034c8cc2b8dca69f9e9fdefeff6655643c139",
+    "catalogSHA256": "5eb1b20b49699a98ee0d49d4f50fabad912a07d64991fae075d537af910edfaf"
+  },
+  "Readori-Kokoroint8-VoiceCatalog-v13.zip": {
+    "speakerCount": 103,
+    "defaultSpeaker": 3,
+    "profile": "kokoro-int8-multi-lang-v1_1",
+    "genderCounts": {
+      "female": 58,
+      "male": 45
+    },
+    "catalogEntries": 103,
+    "modelSHA256": "bda15858163726a492d02a9a727bc263551b86ac77f90812c4b30ff41d380e26",
+    "catalogSHA256": "d8ae3d75ba232497ab546136a45aaf19de9adc20abb1d5cc38fd88d08e81965a"
+  },
+  "Readori-Melo-ZH-EN-VoiceCatalog-v13.zip": {
+    "speakerCount": 1,
+    "defaultSpeaker": 0,
+    "profile": "vits-melo-tts-zh_en",
+    "genderCounts": {
+      "female": 1
+    },
+    "catalogEntries": 1,
+    "modelSHA256": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d",
+    "catalogSHA256": "f1ffbaa1e7856c079f8ab5088642403b2f252df5fdabb54204146f04f24a8d14"
+  }
+}

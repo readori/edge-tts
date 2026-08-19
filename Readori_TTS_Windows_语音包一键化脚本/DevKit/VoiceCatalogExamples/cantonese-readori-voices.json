@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "readori.cantonese.xiaomaiiwn.v1",
+  "modelProfile": "vits-cantonese-hf-xiaomaiiwn",
+  "language": "yue",
+  "speakerCount": 1,
+  "defaultSpeaker": 0,
+  "speakers": [
+    {
+      "sid": 0,
+      "sourceSpeakerId": "default",
+      "displayName": {
+        "zh": "粤语默认音色",
+        "en": "Cantonese Default Voice"
+      },
+      "language": "yue",
+      "metadataSource": "model package manifest; gender not declared",
+      "analysisTags": [],
+      "acoustics": null,
+      "attributes": {
+        "speakerMode": [
+          "single"
+        ]
+      }
+    }
+  ]
+}

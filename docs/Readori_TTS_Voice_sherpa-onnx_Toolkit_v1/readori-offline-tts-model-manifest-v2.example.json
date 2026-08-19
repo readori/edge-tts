@@ -1,0 +1,21 @@
+{
+  "type": "vits",
+  "displayName": "普通话 · AISHELL3 多音色",
+  "model": "model.onnx",
+  "tokens": "tokens.txt",
+  "dataDir": null,
+  "lexicon": "lexicon.txt",
+  "voices": null,
+  "language": "zh-CN",
+  "speakerCount": 174,
+  "defaultSpeaker": 0,
+  "speakerFile": "speakers.txt",
+  "voiceCatalog": "readori-voices.json",
+  "voiceCatalogVersion": 1,
+  "ruleFsts": ["phone.fst", "date.fst", "number.fst", "new_heteronym.fst"],
+  "ruleFars": ["rule.far"],
+  "dictDir": null,
+  "licenseFile": null,
+  "sourceURL": null,
+  "profile": "vits-icefall-zh-aishell3"
+}

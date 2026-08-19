@@ -1,0 +1,4035 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "readori.aishell3.v1",
+  "modelProfile": "vits-icefall-zh-aishell3",
+  "language": "zh-CN",
+  "speakerCount": 174,
+  "defaultSpeaker": 0,
+  "source": {
+    "dataset": "AISHELL-3 / SLR93",
+    "speakerOrder": "speakers.txt in the model package; zero-based line order is used as sid",
+    "metadata": "AISHELL-3 spk-info.txt",
+    "metadataLicense": "Apache-2.0"
+  },
+  "summary": {
+    "gender": {
+      "female": 138,
+      "male": 36
+    },
+    "ageGroupCode": {
+      "B": 136,
+      "C": 30,
+      "D": 7,
+      "A": 1
+    },
+    "accent": {
+      "north": 128,
+      "south": 44,
+      "others": 2
+    }
+  },
+  "speakers": [
+    {
+      "sid": 0,
+      "sourceSpeakerId": "SSB0005",
+      "displayName": {
+        "zh": "女声 001",
+        "en": "Female 001"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 1,
+      "sourceSpeakerId": "SSB0009",
+      "displayName": {
+        "zh": "女声 002",
+        "en": "Female 002"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 2,
+      "sourceSpeakerId": "SSB0011",
+      "displayName": {
+        "zh": "女声 003",
+        "en": "Female 003"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 3,
+      "sourceSpeakerId": "SSB0012",
+      "displayName": {
+        "zh": "女声 004",
+        "en": "Female 004"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 4,
+      "sourceSpeakerId": "SSB0016",
+      "displayName": {
+        "zh": "女声 005",
+        "en": "Female 005"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 5,
+      "sourceSpeakerId": "SSB0018",
+      "displayName": {
+        "zh": "女声 006",
+        "en": "Female 006"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 6,
+      "sourceSpeakerId": "SSB0033",
+      "displayName": {
+        "zh": "女声 007",
+        "en": "Female 007"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 7,
+      "sourceSpeakerId": "SSB0038",
+      "displayName": {
+        "zh": "女声 008",
+        "en": "Female 008"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 8,
+      "sourceSpeakerId": "SSB0043",
+      "displayName": {
+        "zh": "女声 009",
+        "en": "Female 009"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 9,
+      "sourceSpeakerId": "SSB0057",
+      "displayName": {
+        "zh": "女声 010",
+        "en": "Female 010"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 10,
+      "sourceSpeakerId": "SSB0073",
+      "displayName": {
+        "zh": "男声 011",
+        "en": "Male 011"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 11,
+      "sourceSpeakerId": "SSB0080",
+      "displayName": {
+        "zh": "女声 012",
+        "en": "Female 012"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 12,
+      "sourceSpeakerId": "SSB0112",
+      "displayName": {
+        "zh": "女声 013",
+        "en": "Female 013"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 13,
+      "sourceSpeakerId": "SSB0122",
+      "displayName": {
+        "zh": "女声 014",
+        "en": "Female 014"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 14,
+      "sourceSpeakerId": "SSB0133",
+      "displayName": {
+        "zh": "女声 015",
+        "en": "Female 015"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 15,
+      "sourceSpeakerId": "SSB0139",
+      "displayName": {
+        "zh": "男声 016",
+        "en": "Male 016"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 16,
+      "sourceSpeakerId": "SSB0145",
+      "displayName": {
+        "zh": "女声 017",
+        "en": "Female 017"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 17,
+      "sourceSpeakerId": "SSB0149",
+      "displayName": {
+        "zh": "女声 018",
+        "en": "Female 018"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 18,
+      "sourceSpeakerId": "SSB0193",
+      "displayName": {
+        "zh": "女声 019",
+        "en": "Female 019"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 19,
+      "sourceSpeakerId": "SSB0197",
+      "displayName": {
+        "zh": "女声 020",
+        "en": "Female 020"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 20,
+      "sourceSpeakerId": "SSB0200",
+      "displayName": {
+        "zh": "女声 021",
+        "en": "Female 021"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 21,
+      "sourceSpeakerId": "SSB0241",
+      "displayName": {
+        "zh": "男声 022",
+        "en": "Male 022"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 22,
+      "sourceSpeakerId": "SSB0246",
+      "displayName": {
+        "zh": "女声 023",
+        "en": "Female 023"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 23,
+      "sourceSpeakerId": "SSB0261",
+      "displayName": {
+        "zh": "男声 024",
+        "en": "Male 024"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 24,
+      "sourceSpeakerId": "SSB0267",
+      "displayName": {
+        "zh": "女声 025",
+        "en": "Female 025"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 25,
+      "sourceSpeakerId": "SSB0273",
+      "displayName": {
+        "zh": "男声 026",
+        "en": "Male 026"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 26,
+      "sourceSpeakerId": "SSB0287",
+      "displayName": {
+        "zh": "女声 027",
+        "en": "Female 027"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 27,
+      "sourceSpeakerId": "SSB0288",
+      "displayName": {
+        "zh": "女声 028",
+        "en": "Female 028"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 28,
+      "sourceSpeakerId": "SSB0299",
+      "displayName": {
+        "zh": "女声 029",
+        "en": "Female 029"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 29,
+      "sourceSpeakerId": "SSB0307",
+      "displayName": {
+        "zh": "女声 030",
+        "en": "Female 030"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 30,
+      "sourceSpeakerId": "SSB0309",
+      "displayName": {
+        "zh": "女声 031",
+        "en": "Female 031"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 31,
+      "sourceSpeakerId": "SSB0315",
+      "displayName": {
+        "zh": "女声 032",
+        "en": "Female 032"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 32,
+      "sourceSpeakerId": "SSB0316",
+      "displayName": {
+        "zh": "男声 033",
+        "en": "Male 033"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 33,
+      "sourceSpeakerId": "SSB0323",
+      "displayName": {
+        "zh": "女声 034",
+        "en": "Female 034"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 34,
+      "sourceSpeakerId": "SSB0338",
+      "displayName": {
+        "zh": "女声 035",
+        "en": "Female 035"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 35,
+      "sourceSpeakerId": "SSB0339",
+      "displayName": {
+        "zh": "女声 036",
+        "en": "Female 036"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 36,
+      "sourceSpeakerId": "SSB0341",
+      "displayName": {
+        "zh": "女声 037",
+        "en": "Female 037"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 37,
+      "sourceSpeakerId": "SSB0342",
+      "displayName": {
+        "zh": "女声 038",
+        "en": "Female 038"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "others",
+      "accentLabel": {
+        "zh": "其他",
+        "en": "Other accent"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 38,
+      "sourceSpeakerId": "SSB0354",
+      "displayName": {
+        "zh": "女声 039",
+        "en": "Female 039"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 39,
+      "sourceSpeakerId": "SSB0366",
+      "displayName": {
+        "zh": "女声 040",
+        "en": "Female 040"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 40,
+      "sourceSpeakerId": "SSB0375",
+      "displayName": {
+        "zh": "男声 041",
+        "en": "Male 041"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 41,
+      "sourceSpeakerId": "SSB0379",
+      "displayName": {
+        "zh": "女声 042",
+        "en": "Female 042"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 42,
+      "sourceSpeakerId": "SSB0380",
+      "displayName": {
+        "zh": "女声 043",
+        "en": "Female 043"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 43,
+      "sourceSpeakerId": "SSB0382",
+      "displayName": {
+        "zh": "女声 044",
+        "en": "Female 044"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 44,
+      "sourceSpeakerId": "SSB0385",
+      "displayName": {
+        "zh": "女声 045",
+        "en": "Female 045"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 45,
+      "sourceSpeakerId": "SSB0393",
+      "displayName": {
+        "zh": "女声 046",
+        "en": "Female 046"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "A",
+      "ageGroup": {
+        "zh": "少年（<14）",
+        "en": "Child (<14)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 46,
+      "sourceSpeakerId": "SSB0394",
+      "displayName": {
+        "zh": "男声 047",
+        "en": "Male 047"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 47,
+      "sourceSpeakerId": "SSB0395",
+      "displayName": {
+        "zh": "女声 048",
+        "en": "Female 048"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 48,
+      "sourceSpeakerId": "SSB0407",
+      "displayName": {
+        "zh": "男声 049",
+        "en": "Male 049"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 49,
+      "sourceSpeakerId": "SSB0415",
+      "displayName": {
+        "zh": "女声 050",
+        "en": "Female 050"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 50,
+      "sourceSpeakerId": "SSB0426",
+      "displayName": {
+        "zh": "女声 051",
+        "en": "Female 051"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 51,
+      "sourceSpeakerId": "SSB0427",
+      "displayName": {
+        "zh": "女声 052",
+        "en": "Female 052"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 52,
+      "sourceSpeakerId": "SSB0434",
+      "displayName": {
+        "zh": "男声 053",
+        "en": "Male 053"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 53,
+      "sourceSpeakerId": "SSB0435",
+      "displayName": {
+        "zh": "女声 054",
+        "en": "Female 054"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 54,
+      "sourceSpeakerId": "SSB0470",
+      "displayName": {
+        "zh": "女声 055",
+        "en": "Female 055"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 55,
+      "sourceSpeakerId": "SSB0482",
+      "displayName": {
+        "zh": "女声 056",
+        "en": "Female 056"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 56,
+      "sourceSpeakerId": "SSB0502",
+      "displayName": {
+        "zh": "女声 057",
+        "en": "Female 057"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 57,
+      "sourceSpeakerId": "SSB0534",
+      "displayName": {
+        "zh": "女声 058",
+        "en": "Female 058"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 58,
+      "sourceSpeakerId": "SSB0535",
+      "displayName": {
+        "zh": "男声 059",
+        "en": "Male 059"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 59,
+      "sourceSpeakerId": "SSB0539",
+      "displayName": {
+        "zh": "女声 060",
+        "en": "Female 060"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 60,
+      "sourceSpeakerId": "SSB0544",
+      "displayName": {
+        "zh": "男声 061",
+        "en": "Male 061"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 61,
+      "sourceSpeakerId": "SSB0565",
+      "displayName": {
+        "zh": "女声 062",
+        "en": "Female 062"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 62,
+      "sourceSpeakerId": "SSB0570",
+      "displayName": {
+        "zh": "女声 063",
+        "en": "Female 063"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 63,
+      "sourceSpeakerId": "SSB0578",
+      "displayName": {
+        "zh": "女声 064",
+        "en": "Female 064"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 64,
+      "sourceSpeakerId": "SSB0588",
+      "displayName": {
+        "zh": "女声 065",
+        "en": "Female 065"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 65,
+      "sourceSpeakerId": "SSB0590",
+      "displayName": {
+        "zh": "男声 066",
+        "en": "Male 066"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 66,
+      "sourceSpeakerId": "SSB0594",
+      "displayName": {
+        "zh": "女声 067",
+        "en": "Female 067"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 67,
+      "sourceSpeakerId": "SSB0599",
+      "displayName": {
+        "zh": "女声 068",
+        "en": "Female 068"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 68,
+      "sourceSpeakerId": "SSB0601",
+      "displayName": {
+        "zh": "女声 069",
+        "en": "Female 069"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 69,
+      "sourceSpeakerId": "SSB0603",
+      "displayName": {
+        "zh": "男声 070",
+        "en": "Male 070"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 70,
+      "sourceSpeakerId": "SSB0606",
+      "displayName": {
+        "zh": "女声 071",
+        "en": "Female 071"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 71,
+      "sourceSpeakerId": "SSB0607",
+      "displayName": {
+        "zh": "女声 072",
+        "en": "Female 072"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 72,
+      "sourceSpeakerId": "SSB0609",
+      "displayName": {
+        "zh": "男声 073",
+        "en": "Male 073"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 73,
+      "sourceSpeakerId": "SSB0614",
+      "displayName": {
+        "zh": "女声 074",
+        "en": "Female 074"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 74,
+      "sourceSpeakerId": "SSB0623",
+      "displayName": {
+        "zh": "男声 075",
+        "en": "Male 075"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 75,
+      "sourceSpeakerId": "SSB0629",
+      "displayName": {
+        "zh": "男声 076",
+        "en": "Male 076"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 76,
+      "sourceSpeakerId": "SSB0631",
+      "displayName": {
+        "zh": "男声 077",
+        "en": "Male 077"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 77,
+      "sourceSpeakerId": "SSB0632",
+      "displayName": {
+        "zh": "女声 078",
+        "en": "Female 078"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 78,
+      "sourceSpeakerId": "SSB0666",
+      "displayName": {
+        "zh": "女声 079",
+        "en": "Female 079"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 79,
+      "sourceSpeakerId": "SSB0668",
+      "displayName": {
+        "zh": "女声 080",
+        "en": "Female 080"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 80,
+      "sourceSpeakerId": "SSB0671",
+      "displayName": {
+        "zh": "女声 081",
+        "en": "Female 081"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 81,
+      "sourceSpeakerId": "SSB0686",
+      "displayName": {
+        "zh": "女声 082",
+        "en": "Female 082"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 82,
+      "sourceSpeakerId": "SSB0700",
+      "displayName": {
+        "zh": "女声 083",
+        "en": "Female 083"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 83,
+      "sourceSpeakerId": "SSB0710",
+      "displayName": {
+        "zh": "男声 084",
+        "en": "Male 084"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 84,
+      "sourceSpeakerId": "SSB0720",
+      "displayName": {
+        "zh": "女声 085",
+        "en": "Female 085"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 85,
+      "sourceSpeakerId": "SSB0723",
+      "displayName": {
+        "zh": "女声 086",
+        "en": "Female 086"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 86,
+      "sourceSpeakerId": "SSB0737",
+      "displayName": {
+        "zh": "女声 087",
+        "en": "Female 087"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 87,
+      "sourceSpeakerId": "SSB0746",
+      "displayName": {
+        "zh": "女声 088",
+        "en": "Female 088"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 88,
+      "sourceSpeakerId": "SSB0748",
+      "displayName": {
+        "zh": "女声 089",
+        "en": "Female 089"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 89,
+      "sourceSpeakerId": "SSB0751",
+      "displayName": {
+        "zh": "女声 090",
+        "en": "Female 090"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 90,
+      "sourceSpeakerId": "SSB0758",
+      "displayName": {
+        "zh": "女声 091",
+        "en": "Female 091"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 91,
+      "sourceSpeakerId": "SSB0760",
+      "displayName": {
+        "zh": "女声 092",
+        "en": "Female 092"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 92,
+      "sourceSpeakerId": "SSB0762",
+      "displayName": {
+        "zh": "女声 093",
+        "en": "Female 093"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 93,
+      "sourceSpeakerId": "SSB0778",
+      "displayName": {
+        "zh": "女声 094",
+        "en": "Female 094"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 94,
+      "sourceSpeakerId": "SSB0780",
+      "displayName": {
+        "zh": "女声 095",
+        "en": "Female 095"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 95,
+      "sourceSpeakerId": "SSB0784",
+      "displayName": {
+        "zh": "男声 096",
+        "en": "Male 096"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 96,
+      "sourceSpeakerId": "SSB0786",
+      "displayName": {
+        "zh": "女声 097",
+        "en": "Female 097"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 97,
+      "sourceSpeakerId": "SSB0794",
+      "displayName": {
+        "zh": "女声 098",
+        "en": "Female 098"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 98,
+      "sourceSpeakerId": "SSB0817",
+      "displayName": {
+        "zh": "男声 099",
+        "en": "Male 099"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 99,
+      "sourceSpeakerId": "SSB0851",
+      "displayName": {
+        "zh": "女声 100",
+        "en": "Female 100"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 100,
+      "sourceSpeakerId": "SSB0863",
+      "displayName": {
+        "zh": "男声 101",
+        "en": "Male 101"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 101,
+      "sourceSpeakerId": "SSB0871",
+      "displayName": {
+        "zh": "女声 102",
+        "en": "Female 102"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 102,
+      "sourceSpeakerId": "SSB0887",
+      "displayName": {
+        "zh": "男声 103",
+        "en": "Male 103"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 103,
+      "sourceSpeakerId": "SSB0913",
+      "displayName": {
+        "zh": "女声 104",
+        "en": "Female 104"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 104,
+      "sourceSpeakerId": "SSB0915",
+      "displayName": {
+        "zh": "女声 105",
+        "en": "Female 105"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 105,
+      "sourceSpeakerId": "SSB0919",
+      "displayName": {
+        "zh": "女声 106",
+        "en": "Female 106"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 106,
+      "sourceSpeakerId": "SSB0935",
+      "displayName": {
+        "zh": "女声 107",
+        "en": "Female 107"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 107,
+      "sourceSpeakerId": "SSB0966",
+      "displayName": {
+        "zh": "男声 108",
+        "en": "Male 108"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 108,
+      "sourceSpeakerId": "SSB0987",
+      "displayName": {
+        "zh": "女声 109",
+        "en": "Female 109"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 109,
+      "sourceSpeakerId": "SSB1008",
+      "displayName": {
+        "zh": "女声 110",
+        "en": "Female 110"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 110,
+      "sourceSpeakerId": "SSB1020",
+      "displayName": {
+        "zh": "男声 111",
+        "en": "Male 111"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 111,
+      "sourceSpeakerId": "SSB1024",
+      "displayName": {
+        "zh": "女声 112",
+        "en": "Female 112"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 112,
+      "sourceSpeakerId": "SSB1050",
+      "displayName": {
+        "zh": "女声 113",
+        "en": "Female 113"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 113,
+      "sourceSpeakerId": "SSB1055",
+      "displayName": {
+        "zh": "女声 114",
+        "en": "Female 114"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 114,
+      "sourceSpeakerId": "SSB1056",
+      "displayName": {
+        "zh": "女声 115",
+        "en": "Female 115"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 115,
+      "sourceSpeakerId": "SSB1064",
+      "displayName": {
+        "zh": "女声 116",
+        "en": "Female 116"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 116,
+      "sourceSpeakerId": "SSB1072",
+      "displayName": {
+        "zh": "女声 117",
+        "en": "Female 117"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 117,
+      "sourceSpeakerId": "SSB1091",
+      "displayName": {
+        "zh": "女声 118",
+        "en": "Female 118"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 118,
+      "sourceSpeakerId": "SSB1096",
+      "displayName": {
+        "zh": "女声 119",
+        "en": "Female 119"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 119,
+      "sourceSpeakerId": "SSB1100",
+      "displayName": {
+        "zh": "男声 120",
+        "en": "Male 120"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 120,
+      "sourceSpeakerId": "SSB1108",
+      "displayName": {
+        "zh": "女声 121",
+        "en": "Female 121"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 121,
+      "sourceSpeakerId": "SSB1115",
+      "displayName": {
+        "zh": "女声 122",
+        "en": "Female 122"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 122,
+      "sourceSpeakerId": "SSB1125",
+      "displayName": {
+        "zh": "女声 123",
+        "en": "Female 123"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 123,
+      "sourceSpeakerId": "SSB1131",
+      "displayName": {
+        "zh": "女声 124",
+        "en": "Female 124"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 124,
+      "sourceSpeakerId": "SSB1136",
+      "displayName": {
+        "zh": "男声 125",
+        "en": "Male 125"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 125,
+      "sourceSpeakerId": "SSB1138",
+      "displayName": {
+        "zh": "女声 126",
+        "en": "Female 126"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 126,
+      "sourceSpeakerId": "SSB1161",
+      "displayName": {
+        "zh": "女声 127",
+        "en": "Female 127"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 127,
+      "sourceSpeakerId": "SSB1203",
+      "displayName": {
+        "zh": "女声 128",
+        "en": "Female 128"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 128,
+      "sourceSpeakerId": "SSB1204",
+      "displayName": {
+        "zh": "女声 129",
+        "en": "Female 129"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 129,
+      "sourceSpeakerId": "SSB1218",
+      "displayName": {
+        "zh": "女声 130",
+        "en": "Female 130"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 130,
+      "sourceSpeakerId": "SSB1221",
+      "displayName": {
+        "zh": "女声 131",
+        "en": "Female 131"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 131,
+      "sourceSpeakerId": "SSB1253",
+      "displayName": {
+        "zh": "女声 132",
+        "en": "Female 132"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 132,
+      "sourceSpeakerId": "SSB1320",
+      "displayName": {
+        "zh": "女声 133",
+        "en": "Female 133"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "D",
+      "ageGroup": {
+        "zh": "成熟（41+）",
+        "en": "Mature (41+)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 133,
+      "sourceSpeakerId": "SSB1341",
+      "displayName": {
+        "zh": "女声 134",
+        "en": "Female 134"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 134,
+      "sourceSpeakerId": "SSB1366",
+      "displayName": {
+        "zh": "女声 135",
+        "en": "Female 135"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 135,
+      "sourceSpeakerId": "SSB1377",
+      "displayName": {
+        "zh": "女声 136",
+        "en": "Female 136"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 136,
+      "sourceSpeakerId": "SSB1383",
+      "displayName": {
+        "zh": "男声 137",
+        "en": "Male 137"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 137,
+      "sourceSpeakerId": "SSB1385",
+      "displayName": {
+        "zh": "女声 138",
+        "en": "Female 138"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 138,
+      "sourceSpeakerId": "SSB1392",
+      "displayName": {
+        "zh": "女声 139",
+        "en": "Female 139"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 139,
+      "sourceSpeakerId": "SSB1393",
+      "displayName": {
+        "zh": "女声 140",
+        "en": "Female 140"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 140,
+      "sourceSpeakerId": "SSB1408",
+      "displayName": {
+        "zh": "男声 141",
+        "en": "Male 141"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 141,
+      "sourceSpeakerId": "SSB1431",
+      "displayName": {
+        "zh": "女声 142",
+        "en": "Female 142"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 142,
+      "sourceSpeakerId": "SSB1437",
+      "displayName": {
+        "zh": "女声 143",
+        "en": "Female 143"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 143,
+      "sourceSpeakerId": "SSB1448",
+      "displayName": {
+        "zh": "男声 144",
+        "en": "Male 144"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 144,
+      "sourceSpeakerId": "SSB1555",
+      "displayName": {
+        "zh": "女声 145",
+        "en": "Female 145"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 145,
+      "sourceSpeakerId": "SSB1563",
+      "displayName": {
+        "zh": "女声 146",
+        "en": "Female 146"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 146,
+      "sourceSpeakerId": "SSB1567",
+      "displayName": {
+        "zh": "女声 147",
+        "en": "Female 147"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "others",
+      "accentLabel": {
+        "zh": "其他",
+        "en": "Other accent"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 147,
+      "sourceSpeakerId": "SSB1575",
+      "displayName": {
+        "zh": "女声 148",
+        "en": "Female 148"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 148,
+      "sourceSpeakerId": "SSB1585",
+      "displayName": {
+        "zh": "女声 149",
+        "en": "Female 149"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 149,
+      "sourceSpeakerId": "SSB1593",
+      "displayName": {
+        "zh": "女声 150",
+        "en": "Female 150"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 150,
+      "sourceSpeakerId": "SSB1607",
+      "displayName": {
+        "zh": "女声 151",
+        "en": "Female 151"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 151,
+      "sourceSpeakerId": "SSB1624",
+      "displayName": {
+        "zh": "男声 152",
+        "en": "Male 152"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 152,
+      "sourceSpeakerId": "SSB1625",
+      "displayName": {
+        "zh": "女声 153",
+        "en": "Female 153"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 153,
+      "sourceSpeakerId": "SSB1630",
+      "displayName": {
+        "zh": "男声 154",
+        "en": "Male 154"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 154,
+      "sourceSpeakerId": "SSB1650",
+      "displayName": {
+        "zh": "女声 155",
+        "en": "Female 155"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 155,
+      "sourceSpeakerId": "SSB1670",
+      "displayName": {
+        "zh": "女声 156",
+        "en": "Female 156"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 156,
+      "sourceSpeakerId": "SSB1684",
+      "displayName": {
+        "zh": "男声 157",
+        "en": "Male 157"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 157,
+      "sourceSpeakerId": "SSB1686",
+      "displayName": {
+        "zh": "女声 158",
+        "en": "Female 158"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 158,
+      "sourceSpeakerId": "SSB1699",
+      "displayName": {
+        "zh": "女声 159",
+        "en": "Female 159"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 159,
+      "sourceSpeakerId": "SSB1711",
+      "displayName": {
+        "zh": "女声 160",
+        "en": "Female 160"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 160,
+      "sourceSpeakerId": "SSB1759",
+      "displayName": {
+        "zh": "女声 161",
+        "en": "Female 161"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 161,
+      "sourceSpeakerId": "SSB1806",
+      "displayName": {
+        "zh": "女声 162",
+        "en": "Female 162"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 162,
+      "sourceSpeakerId": "SSB1828",
+      "displayName": {
+        "zh": "女声 163",
+        "en": "Female 163"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 163,
+      "sourceSpeakerId": "SSB1831",
+      "displayName": {
+        "zh": "男声 164",
+        "en": "Male 164"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 164,
+      "sourceSpeakerId": "SSB1832",
+      "displayName": {
+        "zh": "女声 165",
+        "en": "Female 165"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 165,
+      "sourceSpeakerId": "SSB1837",
+      "displayName": {
+        "zh": "女声 166",
+        "en": "Female 166"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 166,
+      "sourceSpeakerId": "SSB1846",
+      "displayName": {
+        "zh": "女声 167",
+        "en": "Female 167"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "south",
+      "accentLabel": {
+        "zh": "南方",
+        "en": "Southern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 167,
+      "sourceSpeakerId": "SSB1863",
+      "displayName": {
+        "zh": "男声 168",
+        "en": "Male 168"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 168,
+      "sourceSpeakerId": "SSB1878",
+      "displayName": {
+        "zh": "女声 169",
+        "en": "Female 169"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 169,
+      "sourceSpeakerId": "SSB1891",
+      "displayName": {
+        "zh": "女声 170",
+        "en": "Female 170"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "C",
+      "ageGroup": {
+        "zh": "成年（26–40）",
+        "en": "Adult (26–40)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 170,
+      "sourceSpeakerId": "SSB1918",
+      "displayName": {
+        "zh": "女声 171",
+        "en": "Female 171"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 171,
+      "sourceSpeakerId": "SSB1935",
+      "displayName": {
+        "zh": "男声 172",
+        "en": "Male 172"
+      },
+      "gender": "male",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 172,
+      "sourceSpeakerId": "SSB1939",
+      "displayName": {
+        "zh": "女声 173",
+        "en": "Female 173"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 173,
+      "sourceSpeakerId": "SSB1956",
+      "displayName": {
+        "zh": "女声 174",
+        "en": "Female 174"
+      },
+      "gender": "female",
+      "genderSource": "AISHELL-3 official spk-info",
+      "ageGroupCode": "B",
+      "ageGroup": {
+        "zh": "青年（14–25）",
+        "en": "Young (14–25)"
+      },
+      "accent": "north",
+      "accentLabel": {
+        "zh": "北方",
+        "en": "Northern Mandarin"
+      },
+      "metadataSource": "AISHELL-3 official spk-info",
+      "acoustics": null,
+      "analysisTags": []
+    }
+  ]
+}

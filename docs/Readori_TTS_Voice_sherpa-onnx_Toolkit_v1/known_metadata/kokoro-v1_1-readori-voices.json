@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "readori.kokoro.v1_1",
+  "modelProfile": "kokoro-multi-lang-v1_1",
+  "speakerCount": 103,
+  "defaultSpeaker": 3,
+  "summary": {
+    "en-US-female": 2,
+    "en-GB-female": 1,
+    "zh-CN-female": 55,
+    "zh-CN-male": 45
+  },
+  "speakers": [
+    {
+      "sid": 0,
+      "sourceSpeakerId": "af_maple",
+      "language": "en-US",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 1,
+      "sourceSpeakerId": "af_sol",
+      "language": "en-US",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 2,
+      "sourceSpeakerId": "bf_vale",
+      "language": "en-GB",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 3,
+      "sourceSpeakerId": "zf_001",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 4,
+      "sourceSpeakerId": "zf_002",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 5,
+      "sourceSpeakerId": "zf_003",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 6,
+      "sourceSpeakerId": "zf_004",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 7,
+      "sourceSpeakerId": "zf_005",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 8,
+      "sourceSpeakerId": "zf_006",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 9,
+      "sourceSpeakerId": "zf_007",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 10,
+      "sourceSpeakerId": "zf_008",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 11,
+      "sourceSpeakerId": "zf_017",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 12,
+      "sourceSpeakerId": "zf_018",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 13,
+      "sourceSpeakerId": "zf_019",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 14,
+      "sourceSpeakerId": "zf_021",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 15,
+      "sourceSpeakerId": "zf_022",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 16,
+      "sourceSpeakerId": "zf_023",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 17,
+      "sourceSpeakerId": "zf_024",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 18,
+      "sourceSpeakerId": "zf_026",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 19,
+      "sourceSpeakerId": "zf_027",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 20,
+      "sourceSpeakerId": "zf_028",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 21,
+      "sourceSpeakerId": "zf_032",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 22,
+      "sourceSpeakerId": "zf_036",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 23,
+      "sourceSpeakerId": "zf_038",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 24,
+      "sourceSpeakerId": "zf_039",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 25,
+      "sourceSpeakerId": "zf_040",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 26,
+      "sourceSpeakerId": "zf_042",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 27,
+      "sourceSpeakerId": "zf_043",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 28,
+      "sourceSpeakerId": "zf_044",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 29,
+      "sourceSpeakerId": "zf_046",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 30,
+      "sourceSpeakerId": "zf_047",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 31,
+      "sourceSpeakerId": "zf_048",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 32,
+      "sourceSpeakerId": "zf_049",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 33,
+      "sourceSpeakerId": "zf_051",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 34,
+      "sourceSpeakerId": "zf_059",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 35,
+      "sourceSpeakerId": "zf_060",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 36,
+      "sourceSpeakerId": "zf_067",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 37,
+      "sourceSpeakerId": "zf_070",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 38,
+      "sourceSpeakerId": "zf_071",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 39,
+      "sourceSpeakerId": "zf_072",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 40,
+      "sourceSpeakerId": "zf_073",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 41,
+      "sourceSpeakerId": "zf_074",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 42,
+      "sourceSpeakerId": "zf_075",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 43,
+      "sourceSpeakerId": "zf_076",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 44,
+      "sourceSpeakerId": "zf_077",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 45,
+      "sourceSpeakerId": "zf_078",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 46,
+      "sourceSpeakerId": "zf_079",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 47,
+      "sourceSpeakerId": "zf_083",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 48,
+      "sourceSpeakerId": "zf_084",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 49,
+      "sourceSpeakerId": "zf_085",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 50,
+      "sourceSpeakerId": "zf_086",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 51,
+      "sourceSpeakerId": "zf_087",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 52,
+      "sourceSpeakerId": "zf_088",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 53,
+      "sourceSpeakerId": "zf_090",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 54,
+      "sourceSpeakerId": "zf_092",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 55,
+      "sourceSpeakerId": "zf_093",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 56,
+      "sourceSpeakerId": "zf_094",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 57,
+      "sourceSpeakerId": "zf_099",
+      "language": "zh-CN",
+      "gender": "female",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 58,
+      "sourceSpeakerId": "zm_009",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 59,
+      "sourceSpeakerId": "zm_010",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 60,
+      "sourceSpeakerId": "zm_011",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 61,
+      "sourceSpeakerId": "zm_012",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 62,
+      "sourceSpeakerId": "zm_013",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 63,
+      "sourceSpeakerId": "zm_014",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 64,
+      "sourceSpeakerId": "zm_015",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 65,
+      "sourceSpeakerId": "zm_016",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 66,
+      "sourceSpeakerId": "zm_020",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 67,
+      "sourceSpeakerId": "zm_025",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 68,
+      "sourceSpeakerId": "zm_029",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 69,
+      "sourceSpeakerId": "zm_030",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 70,
+      "sourceSpeakerId": "zm_031",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 71,
+      "sourceSpeakerId": "zm_033",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 72,
+      "sourceSpeakerId": "zm_034",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 73,
+      "sourceSpeakerId": "zm_035",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 74,
+      "sourceSpeakerId": "zm_037",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 75,
+      "sourceSpeakerId": "zm_041",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 76,
+      "sourceSpeakerId": "zm_045",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 77,
+      "sourceSpeakerId": "zm_050",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 78,
+      "sourceSpeakerId": "zm_052",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 79,
+      "sourceSpeakerId": "zm_053",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 80,
+      "sourceSpeakerId": "zm_054",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 81,
+      "sourceSpeakerId": "zm_055",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 82,
+      "sourceSpeakerId": "zm_056",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 83,
+      "sourceSpeakerId": "zm_057",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 84,
+      "sourceSpeakerId": "zm_058",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 85,
+      "sourceSpeakerId": "zm_061",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 86,
+      "sourceSpeakerId": "zm_062",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 87,
+      "sourceSpeakerId": "zm_063",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 88,
+      "sourceSpeakerId": "zm_064",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 89,
+      "sourceSpeakerId": "zm_065",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 90,
+      "sourceSpeakerId": "zm_066",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 91,
+      "sourceSpeakerId": "zm_068",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 92,
+      "sourceSpeakerId": "zm_069",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 93,
+      "sourceSpeakerId": "zm_080",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 94,
+      "sourceSpeakerId": "zm_081",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 95,
+      "sourceSpeakerId": "zm_082",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 96,
+      "sourceSpeakerId": "zm_089",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 97,
+      "sourceSpeakerId": "zm_091",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 98,
+      "sourceSpeakerId": "zm_095",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 99,
+      "sourceSpeakerId": "zm_096",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 100,
+      "sourceSpeakerId": "zm_097",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 101,
+      "sourceSpeakerId": "zm_098",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    },
+    {
+      "sid": 102,
+      "sourceSpeakerId": "zm_100",
+      "language": "zh-CN",
+      "gender": "male",
+      "metadataSource": "sherpa-onnx kokoro-multi-lang-v1_1 official mapping",
+      "acoustics": null,
+      "analysisTags": []
+    }
+  ]
+}

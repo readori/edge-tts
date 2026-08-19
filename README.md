@@ -143,9 +143,10 @@ The voice list is obtained at runtime from `edge-tts`, so the gateway is not lim
 
 After publishing your own HTTPS hostname, generate a package:
 
+The installer exposes `generate-readori-pack.py` in `/usr/local/bin` and the wrapper always uses the project virtualenv.
+
 ```bash
-sudo /opt/readori-edge-tts/.venv/bin/python \
-  /opt/readori-edge-tts/scripts/generate-readori-pack.py \
+generate-readori-pack.py \
   --base-url https://tts.example.com \
   --mode post \
   --scope global \
@@ -184,6 +185,8 @@ Readori Edge TTS
 ```
 
 See [docs/DEPLOYMENT_CN.md](docs/DEPLOYMENT_CN.md).
+
+升级后的完整验收、POST 接口测试、语言包生成与安全检查见 [docs/UPGRADE_POSTCHECK_CN.md](docs/UPGRADE_POSTCHECK_CN.md)。
 
 ## Upgrade
 

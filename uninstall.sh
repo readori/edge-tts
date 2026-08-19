@@ -14,6 +14,11 @@ rm -f /etc/systemd/system/readori-edge-tts.service
 systemctl daemon-reload
 rm -rf /opt/readori-edge-tts
 
+PACK_GENERATOR_BIN="/usr/local/bin/generate-readori-pack.py"
+if [[ -f "$PACK_GENERATOR_BIN" ]] && grep -q '/opt/readori-edge-tts/scripts/generate-readori-pack.py' "$PACK_GENERATOR_BIN"; then
+  rm -f "$PACK_GENERATOR_BIN"
+fi
+
 if $PURGE; then
   rm -f /etc/readori-edge-tts.env /root/readori-edge-tts-token
   userdel readori-tts 2>/dev/null || true

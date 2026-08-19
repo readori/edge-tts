@@ -5,6 +5,7 @@ INSTALL_DIR="/opt/readori-edge-tts"
 ENV_FILE="/etc/readori-edge-tts.env"
 SERVICE_FILE="/etc/systemd/system/readori-edge-tts.service"
 TOKEN_FILE="/root/readori-edge-tts-token"
+PACK_GENERATOR_BIN="/usr/local/bin/generate-readori-pack.py"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SERVICE_USER="readori-tts"
 
@@ -50,6 +51,21 @@ fi
 python3 -m venv "$INSTALL_DIR/.venv"
 "$INSTALL_DIR/.venv/bin/python" -m pip install --upgrade pip
 "$INSTALL_DIR/.venv/bin/python" -m pip install -r "$INSTALL_DIR/requirements.txt"
+
+# Install a stable system-wide wrapper for the Readori language-pack generator.
+# The wrapper always uses this project's virtualenv, so users can simply run:
+#   generate-readori-pack.py --help
+# without depending on the system Python environment or knowing /opt paths.
+if [[ -f "$INSTALL_DIR/scripts/generate-readori-pack.py" ]]; then
+  cat > "$PACK_GENERATOR_BIN" <<'WRAPPER'
+#!/usr/bin/env bash
+set -euo pipefail
+exec /opt/readori-edge-tts/.venv/bin/python \
+  /opt/readori-edge-tts/scripts/generate-readori-pack.py "$@"
+WRAPPER
+  chmod 0755 "$PACK_GENERATOR_BIN"
+  "$PACK_GENERATOR_BIN" --help >/dev/null
+fi
 
 if [[ ! -f "$ENV_FILE" ]]; then
   install -m 0640 "$SCRIPT_DIR/readori-edge-tts.env.example" "$ENV_FILE"
@@ -106,4 +122,7 @@ echo
 echo "Installed successfully."
 echo "Token saved at: $TOKEN_FILE"
 echo "Service: http://127.0.0.1:8788"
+if [[ -x "$PACK_GENERATOR_BIN" ]]; then
+  echo "Pack generator: generate-readori-pack.py"
+fi
 echo "Do NOT expose TCP 8788 publicly; use Cloudflare Tunnel/HTTPS."

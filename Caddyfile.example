@@ -1,0 +1,6 @@
+# Optional alternative to Cloudflare Tunnel.
+# Replace tts.example.com and keep the Python service on localhost.
+tts.example.com {
+    reverse_proxy 127.0.0.1:8788
+    encode zstd gzip
+}

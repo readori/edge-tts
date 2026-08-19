@@ -1,0 +1,289 @@
+[
+  {
+    "name": "✨ 粤语·晓佳 (自然女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-HK-HiuGaaiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541000
+  },
+  {
+    "name": "✨ 粤语·晓曼 (温和女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-HK-HiuMaanNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541001
+  },
+  {
+    "name": "✨ 粤语·云龙 (沉稳男声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-HK-WanLungNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541002
+  },
+  {
+    "name": "🌟 国语·晓晓 (全能女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-XiaoxiaoNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541003
+  },
+  {
+    "name": "🌟 国语·晓伊 (清新女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-XiaoyiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541004
+  },
+  {
+    "name": "🌟 国语·云健 (严谨男声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-YunjianNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541005
+  },
+  {
+    "name": "🌟 国语·云希 (情感男声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-YunxiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541006
+  },
+  {
+    "name": "🌟 国语·云霞 (明快女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-YunxiaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541007
+  },
+  {
+    "name": "🌟 国语·云扬 (播音男声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-YunyangNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541008
+  },
+  {
+    "name": "🚩 方言·小北 (辽宁口音) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-liaoning-XiaobeiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541009
+  },
+  {
+    "name": "🚩 方言·小妮 (陕西口音) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-CN-shaanxi-XiaoniNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541010
+  },
+  {
+    "name": "🇹🇼 台湾·晓辰 (专业女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-TW-HsiaoChenNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541011
+  },
+  {
+    "name": "🇹🇼 台湾·云哲 (深沉男声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-TW-YunJheNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541012
+  },
+  {
+    "name": "🇹🇼 台湾·晓雨 (轻柔女声) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=zh-TW-HsiaoYuNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541013
+  },
+  {
+    "name": "🇺🇸 English·Aria (Female) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=en-US-AriaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541014
+  },
+  {
+    "name": "🇺🇸 English·Guy (Male) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=en-US-GuyNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541015
+  },
+  {
+    "name": "🇺🇸 English·Ava Multilingual (Female) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=en-US-AvaMultilingualNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541016
+  },
+  {
+    "name": "🇬🇧 English UK·Sonia (Female) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=en-GB-SoniaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541017
+  },
+  {
+    "name": "🇬🇧 English UK·Ryan (Male) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=en-GB-RyanNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541018
+  },
+  {
+    "name": "🇯🇵 日本語·Nanami (女性) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ja-JP-NanamiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541019
+  },
+  {
+    "name": "🇯🇵 日本語·Keita (男性) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ja-JP-KeitaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541020
+  },
+  {
+    "name": "🇰🇷 한국어·SunHi (여성) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ko-KR-SunHiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541021
+  },
+  {
+    "name": "🇰🇷 한국어·InJoon (남성) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ko-KR-InJoonNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541022
+  },
+  {
+    "name": "🇫🇷 Français·Denise (Femme) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=fr-FR-DeniseNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541023
+  },
+  {
+    "name": "🇫🇷 Français·Henri (Homme) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=fr-FR-HenriNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541024
+  },
+  {
+    "name": "🇪🇸 Español·Elvira (Mujer) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=es-ES-ElviraNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541025
+  },
+  {
+    "name": "🇪🇸 Español·Alvaro (Hombre) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=es-ES-AlvaroNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541026
+  },
+  {
+    "name": "🇲🇽 Español MX·Dalia (Mujer) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=es-MX-DaliaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541027
+  },
+  {
+    "name": "🇲🇽 Español MX·Jorge (Hombre) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=es-MX-JorgeNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541028
+  },
+  {
+    "name": "🇩🇪 Deutsch·Katja (Frau) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=de-DE-KatjaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541029
+  },
+  {
+    "name": "🇩🇪 Deutsch·Conrad (Mann) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=de-DE-ConradNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541030
+  },
+  {
+    "name": "🇮🇹 Italiano·Elsa (Donna) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=it-IT-ElsaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541031
+  },
+  {
+    "name": "🇮🇹 Italiano·Diego (Uomo) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=it-IT-DiegoNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541032
+  },
+  {
+    "name": "🇧🇷 Português BR·Francisca (Feminina) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=pt-BR-FranciscaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541033
+  },
+  {
+    "name": "🇧🇷 Português BR·Antonio (Masculina) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=pt-BR-AntonioNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541034
+  },
+  {
+    "name": "🇷🇺 Русский·Svetlana (Женский) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ru-RU-SvetlanaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541035
+  },
+  {
+    "name": "🇷🇺 Русский·Dmitry (Мужской) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ru-RU-DmitryNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541036
+  },
+  {
+    "name": "🇮🇳 हिन्दी·Swara (महिला) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=hi-IN-SwaraNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541037
+  },
+  {
+    "name": "🇮🇳 हिन्दी·Madhur (पुरुष) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=hi-IN-MadhurNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541038
+  },
+  {
+    "name": "🇸🇦 العربية·Zariyah (أنثى) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ar-SA-ZariyahNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541039
+  },
+  {
+    "name": "🇸🇦 العربية·Hamed (ذكر) · POST",
+    "url": "https://tts.example.com/api/synthesis,{\"method\":\"POST\",\"body\":\"voiceName=ar-SA-HamedNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{encodeURIComponent(speakText)}}\"}",
+    "header": "{\"Authorization\":\"Bearer \",\"Content-Type\":\"application/x-www-form-urlencoded\"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915541040
+  }
+]

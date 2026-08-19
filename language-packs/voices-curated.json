@@ -1,0 +1,248 @@
+[
+  {
+    "id": 1768915532000,
+    "name": "✨ 粤语·晓佳 (自然女声)",
+    "voice": "zh-HK-HiuGaaiNeural",
+    "locale": "zh-HK"
+  },
+  {
+    "id": 1768915532001,
+    "name": "✨ 粤语·晓曼 (温和女声)",
+    "voice": "zh-HK-HiuMaanNeural",
+    "locale": "zh-HK"
+  },
+  {
+    "id": 1768915532002,
+    "name": "✨ 粤语·云龙 (沉稳男声)",
+    "voice": "zh-HK-WanLungNeural",
+    "locale": "zh-HK"
+  },
+  {
+    "id": 1768915532003,
+    "name": "🌟 国语·晓晓 (全能女声)",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532004,
+    "name": "🌟 国语·晓伊 (清新女声)",
+    "voice": "zh-CN-XiaoyiNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532005,
+    "name": "🌟 国语·云健 (严谨男声)",
+    "voice": "zh-CN-YunjianNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532006,
+    "name": "🌟 国语·云希 (情感男声)",
+    "voice": "zh-CN-YunxiNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532007,
+    "name": "🌟 国语·云霞 (明快女声)",
+    "voice": "zh-CN-YunxiaNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532008,
+    "name": "🌟 国语·云扬 (播音男声)",
+    "voice": "zh-CN-YunyangNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532009,
+    "name": "🚩 方言·小北 (辽宁口音)",
+    "voice": "zh-CN-liaoning-XiaobeiNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532010,
+    "name": "🚩 方言·小妮 (陕西口音)",
+    "voice": "zh-CN-shaanxi-XiaoniNeural",
+    "locale": "zh-CN"
+  },
+  {
+    "id": 1768915532011,
+    "name": "🇹🇼 台湾·晓辰 (专业女声)",
+    "voice": "zh-TW-HsiaoChenNeural",
+    "locale": "zh-TW"
+  },
+  {
+    "id": 1768915532012,
+    "name": "🇹🇼 台湾·云哲 (深沉男声)",
+    "voice": "zh-TW-YunJheNeural",
+    "locale": "zh-TW"
+  },
+  {
+    "id": 1768915532013,
+    "name": "🇹🇼 台湾·晓雨 (轻柔女声)",
+    "voice": "zh-TW-HsiaoYuNeural",
+    "locale": "zh-TW"
+  },
+  {
+    "id": 1768915532014,
+    "name": "🇺🇸 English·Aria (Female)",
+    "voice": "en-US-AriaNeural",
+    "locale": "en-US"
+  },
+  {
+    "id": 1768915532015,
+    "name": "🇺🇸 English·Guy (Male)",
+    "voice": "en-US-GuyNeural",
+    "locale": "en-US"
+  },
+  {
+    "id": 1768915532016,
+    "name": "🇺🇸 English·Ava Multilingual (Female)",
+    "voice": "en-US-AvaMultilingualNeural",
+    "locale": "en-US"
+  },
+  {
+    "id": 1768915532017,
+    "name": "🇬🇧 English UK·Sonia (Female)",
+    "voice": "en-GB-SoniaNeural",
+    "locale": "en-GB"
+  },
+  {
+    "id": 1768915532018,
+    "name": "🇬🇧 English UK·Ryan (Male)",
+    "voice": "en-GB-RyanNeural",
+    "locale": "en-GB"
+  },
+  {
+    "id": 1768915532019,
+    "name": "🇯🇵 日本語·Nanami (女性)",
+    "voice": "ja-JP-NanamiNeural",
+    "locale": "ja-JP"
+  },
+  {
+    "id": 1768915532020,
+    "name": "🇯🇵 日本語·Keita (男性)",
+    "voice": "ja-JP-KeitaNeural",
+    "locale": "ja-JP"
+  },
+  {
+    "id": 1768915532021,
+    "name": "🇰🇷 한국어·SunHi (여성)",
+    "voice": "ko-KR-SunHiNeural",
+    "locale": "ko-KR"
+  },
+  {
+    "id": 1768915532022,
+    "name": "🇰🇷 한국어·InJoon (남성)",
+    "voice": "ko-KR-InJoonNeural",
+    "locale": "ko-KR"
+  },
+  {
+    "id": 1768915532023,
+    "name": "🇫🇷 Français·Denise (Femme)",
+    "voice": "fr-FR-DeniseNeural",
+    "locale": "fr-FR"
+  },
+  {
+    "id": 1768915532024,
+    "name": "🇫🇷 Français·Henri (Homme)",
+    "voice": "fr-FR-HenriNeural",
+    "locale": "fr-FR"
+  },
+  {
+    "id": 1768915532025,
+    "name": "🇪🇸 Español·Elvira (Mujer)",
+    "voice": "es-ES-ElviraNeural",
+    "locale": "es-ES"
+  },
+  {
+    "id": 1768915532026,
+    "name": "🇪🇸 Español·Alvaro (Hombre)",
+    "voice": "es-ES-AlvaroNeural",
+    "locale": "es-ES"
+  },
+  {
+    "id": 1768915532027,
+    "name": "🇲🇽 Español MX·Dalia (Mujer)",
+    "voice": "es-MX-DaliaNeural",
+    "locale": "es-MX"
+  },
+  {
+    "id": 1768915532028,
+    "name": "🇲🇽 Español MX·Jorge (Hombre)",
+    "voice": "es-MX-JorgeNeural",
+    "locale": "es-MX"
+  },
+  {
+    "id": 1768915532029,
+    "name": "🇩🇪 Deutsch·Katja (Frau)",
+    "voice": "de-DE-KatjaNeural",
+    "locale": "de-DE"
+  },
+  {
+    "id": 1768915532030,
+    "name": "🇩🇪 Deutsch·Conrad (Mann)",
+    "voice": "de-DE-ConradNeural",
+    "locale": "de-DE"
+  },
+  {
+    "id": 1768915532031,
+    "name": "🇮🇹 Italiano·Elsa (Donna)",
+    "voice": "it-IT-ElsaNeural",
+    "locale": "it-IT"
+  },
+  {
+    "id": 1768915532032,
+    "name": "🇮🇹 Italiano·Diego (Uomo)",
+    "voice": "it-IT-DiegoNeural",
+    "locale": "it-IT"
+  },
+  {
+    "id": 1768915532033,
+    "name": "🇧🇷 Português BR·Francisca (Feminina)",
+    "voice": "pt-BR-FranciscaNeural",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 1768915532034,
+    "name": "🇧🇷 Português BR·Antonio (Masculina)",
+    "voice": "pt-BR-AntonioNeural",
+    "locale": "pt-BR"
+  },
+  {
+    "id": 1768915532035,
+    "name": "🇷🇺 Русский·Svetlana (Женский)",
+    "voice": "ru-RU-SvetlanaNeural",
+    "locale": "ru-RU"
+  },
+  {
+    "id": 1768915532036,
+    "name": "🇷🇺 Русский·Dmitry (Мужской)",
+    "voice": "ru-RU-DmitryNeural",
+    "locale": "ru-RU"
+  },
+  {
+    "id": 1768915532037,
+    "name": "🇮🇳 हिन्दी·Swara (महिला)",
+    "voice": "hi-IN-SwaraNeural",
+    "locale": "hi-IN"
+  },
+  {
+    "id": 1768915532038,
+    "name": "🇮🇳 हिन्दी·Madhur (पुरुष)",
+    "voice": "hi-IN-MadhurNeural",
+    "locale": "hi-IN"
+  },
+  {
+    "id": 1768915532039,
+    "name": "🇸🇦 العربية·Zariyah (أنثى)",
+    "voice": "ar-SA-ZariyahNeural",
+    "locale": "ar-SA"
+  },
+  {
+    "id": 1768915532040,
+    "name": "🇸🇦 العربية·Hamed (ذكر)",
+    "voice": "ar-SA-HamedNeural",
+    "locale": "ar-SA"
+  }
+]

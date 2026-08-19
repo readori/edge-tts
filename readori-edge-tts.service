@@ -1,0 +1,30 @@
+[Unit]
+Description=Readori Oracle Edge-TTS gateway v2
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=readori-tts
+Group=readori-tts
+WorkingDirectory=/opt/readori-edge-tts
+EnvironmentFile=/etc/readori-edge-tts.env
+ExecStart=/opt/readori-edge-tts/.venv/bin/python /opt/readori-edge-tts/server.py
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=650M
+TasksMax=96
+
+[Install]
+WantedBy=multi-user.target

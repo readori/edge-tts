@@ -1,0 +1,100 @@
+[
+  {
+    "name": "✨ 粤语·晓佳 (自然女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-HK-HiuGaaiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532000
+  },
+  {
+    "name": "✨ 粤语·晓曼 (温和女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-HK-HiuMaanNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532001
+  },
+  {
+    "name": "✨ 粤语·云龙 (沉稳男声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-HK-WanLungNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532002
+  },
+  {
+    "name": "🌟 国语·晓晓 (全能女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-XiaoxiaoNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532003
+  },
+  {
+    "name": "🌟 国语·晓伊 (清新女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-XiaoyiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532004
+  },
+  {
+    "name": "🌟 国语·云健 (严谨男声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-YunjianNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532005
+  },
+  {
+    "name": "🌟 国语·云希 (情感男声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-YunxiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532006
+  },
+  {
+    "name": "🌟 国语·云霞 (明快女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-YunxiaNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532007
+  },
+  {
+    "name": "🌟 国语·云扬 (播音男声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-YunyangNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532008
+  },
+  {
+    "name": "🚩 方言·小北 (辽宁口音)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-liaoning-XiaobeiNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532009
+  },
+  {
+    "name": "🚩 方言·小妮 (陕西口音)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-CN-shaanxi-XiaoniNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532010
+  },
+  {
+    "name": "🇹🇼 台湾·晓辰 (专业女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-TW-HsiaoChenNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532011
+  },
+  {
+    "name": "🇹🇼 台湾·云哲 (深沉男声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-TW-YunJheNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532012
+  },
+  {
+    "name": "🇹🇼 台湾·晓雨 (轻柔女声)",
+    "url": "https://tts.example.com/api/synthesis?voiceName=zh-TW-HsiaoYuNeural&format=audio-24khz-48kbitrate-mono-mp3&rate={{speakSpeed/10}}&text={{String(speakText).replace(/&/g, '&amp;').replace(/\\\"/g, '&quot;').replace(/'/g, '&apos;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}}",
+    "header": "{\"Authorization\":\"Bearer \"}",
+    "contentType": "audio/mpeg",
+    "id": 1768915532013
+  }
+]
